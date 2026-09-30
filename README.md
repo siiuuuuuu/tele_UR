@@ -263,19 +263,11 @@ The `data.zarr` root stores `recorded_action_offset_frames`,
 HDF5 files with different recorded offsets cannot be merged without an
 explicit override.
 
-To compare other future-label offsets, use:
-
-```bash
-# Generate +1, +2, and +3 regular datasets
-bash convert_data_action_offset.sh
-
-# Generate only +2
-bash convert_data_action_offset.sh 2
-
-# Rollout/expert equivalents
-bash convert_rollout_data_action_offset.sh
-bash convert_rollout_data_action_offset.sh 2
-```
+To use another future-label offset, set `action_offset_frames` in
+`convert_data.sh` for regular demonstrations or in `convert_rollout_data.sh`
+for rollout/expert data, then choose a distinct `save_dir` and run the
+corresponding script. Each invocation produces one dataset for the configured
+offset.
 
 The raw HDF5 `timestamps/` diagnostics are intentionally not copied into the
 training dataset. Regular demonstration conversion marks all episodes

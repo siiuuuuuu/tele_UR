@@ -3,7 +3,7 @@
 
 
 # Edit these settings before collectin data.
-demo_dir="${HOME}/dp_data/task3"
+demo_dir="${HOME}/dp_data/task_airpod_expertdata"
 ur_host="192.168.3.6"
 workspace_x=(-1.5 1.5)
 workspace_y=(-1.5 1.5)

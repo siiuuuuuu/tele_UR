@@ -4,9 +4,9 @@
 # Edit these settings before converting regular teleoperation data.
 # Source H5 files may contain a raw-only "timestamps" group; the training
 # Zarr+memmap dataset intentionally drops it.
-demo_dir="${HOME}/dp_data/task3_test_demo"
+demo_dir="${HOME}/dp_data/task_airpod_expertdata"
 # This directory is overwritten if it already exists.
-save_dir="${HOME}/dp_data/zarr_task3_test"
+save_dir="${HOME}/dp_data/zarr_task_airpod_expertdata"
 # Use 1 to include an observation type, or 0 to skip it. Visual arrays are
 # written as NPY memmaps; state/action/meta remain in data.zarr.
 save_img="1"
